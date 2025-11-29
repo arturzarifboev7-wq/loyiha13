@@ -1,9 +1,11 @@
 import React, { useState } from "react";
+import Salom from "./artur";
+
 
 export default function App() {
   const [posts, setPosts] = useState([
     { id: 1, title: "Mening dostim Alisher u It ga 2 yildan beri keladi lekn haligacha hech nima organmagan.." },
-    { id: 2, title: "abdusharipova boryaxon u prosti ." },
+    { id: 2, title: "abdusharipova boryaxon u zor dost." },
     { id: 3, title: "Mening dostim Dilshod. U BMW mashinalariga qiziqadi." }
   ]);
 
@@ -20,7 +22,8 @@ export default function App() {
         </h1>
 
         <div className="space-y-12">
-
+        <Salom name = "Artur"/>
+        <Salom name = "Borya"/> 
           {posts.find(p => p.id === 1) && (
             <div className="group relative bg-gradient-to-r from-rose-600 to-pink-600 rounded-3xl p-10 shadow-2xl 
                             transform hover:-translate-y-3 hover:shadow-rose-500/50 transition-all duration-500">
